@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/dtu-delhi-resume-template?ref=github)
 
-![DTU Delhi Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25757-4abf-752d-96f7-16ea5f178f12/1796765908806.webp)
+![DTU Delhi Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25757-4abf-752d-96f7-16ea5f178f12/1796765908806.webp)
 
 [Download the sample PDF](dtu-delhi-resume-template.pdf)
 
